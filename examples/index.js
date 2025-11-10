@@ -34,7 +34,7 @@
     const words = text.toLowerCase().split(/\W+/);
     const scores = {};
     const updateScores = function (dict, word) {
-      // eslint-disable-next-line prefer-const
+       
       for (let exIndex in dict) {
         let exScore = scores[exIndex];
         if (!exScore) {
@@ -50,7 +50,7 @@
         updateScores(dict, word);
       } else {
         const r = new RegExp(word);
-        // eslint-disable-next-line prefer-const
+         
         for (let idx in info.wordIndex) {
           if (r.test(idx)) {
             updateScores(info.wordIndex[idx], word);
@@ -59,12 +59,12 @@
       }
     });
     const examples = [];
-    // eslint-disable-next-line prefer-const
+     
     for (let exIndex in scores) {
       const ex = info.examples[exIndex];
       ex.score = 0;
       ex.words = 0;
-      // eslint-disable-next-line prefer-const
+       
       for (let word in scores[exIndex]) {
         ex.score += scores[exIndex][word];
         ex.words++;

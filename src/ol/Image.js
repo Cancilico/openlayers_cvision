@@ -191,7 +191,7 @@ class ImageWrapper extends EventTarget {
           })
           .catch((error) => {
             this.state = ImageState.ERROR;
-            console.error(error); // eslint-disable-line no-console
+            console.error(error);  
           })
           .finally(() => this.changed());
       }

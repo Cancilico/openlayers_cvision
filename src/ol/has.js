@@ -52,7 +52,7 @@ export const DEVICE_PIXEL_RATIO =
 export const WORKER_OFFSCREEN_CANVAS =
   typeof WorkerGlobalScope !== 'undefined' &&
   typeof OffscreenCanvas !== 'undefined' &&
-  self instanceof WorkerGlobalScope; //eslint-disable-line
+  self instanceof WorkerGlobalScope;  
 
 /**
  * Image.prototype.decode() is supported.

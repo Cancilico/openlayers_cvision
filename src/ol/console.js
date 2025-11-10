@@ -39,7 +39,7 @@ export function log(...args) {
   if (level > levels.info) {
     return;
   }
-  console.log(...args); // eslint-disable-line no-console
+  console.log(...args);  
 }
 
 /**
@@ -49,7 +49,7 @@ export function warn(...args) {
   if (level > levels.warn) {
     return;
   }
-  console.warn(...args); // eslint-disable-line no-console
+  console.warn(...args);  
 }
 
 /**
@@ -59,5 +59,5 @@ export function error(...args) {
   if (level > levels.error) {
     return;
   }
-  console.error(...args); // eslint-disable-line no-console
+  console.error(...args);  
 }

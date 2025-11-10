@@ -3,7 +3,7 @@ import View from '../src/ol/View.js';
 import FullScreen from '../src/ol/control/FullScreen.js';
 import Layer from '../src/ol/layer/Layer.js';
 import Source from '../src/ol/source/Source.js';
-import Worker from 'worker-loader!./offscreen-canvas.worker.js'; //eslint-disable-line
+import Worker from 'worker-loader!./offscreen-canvas.worker.js';  
 import {createXYZ} from '../src/ol/tilegrid.js';
 import {
   compose,

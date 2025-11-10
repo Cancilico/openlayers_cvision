@@ -540,7 +540,7 @@ class GeoTIFFSource extends DataTile {
       const image = firstSource[i];
       const modelTransformation = image.fileDirectory.ModelTransformation;
       if (modelTransformation) {
-        // eslint-disable-next-line no-unused-vars
+         
         const [a, b, c, d, e, f, g, h] = modelTransformation;
         const matrix = multiplyTransform(
           multiplyTransform(

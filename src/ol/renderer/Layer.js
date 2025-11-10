@@ -37,7 +37,7 @@ class LayerRenderer extends Observable {
      * @type {Array<string>}
      * @private
      */
-    this.staleKeys_ = new Array();
+    this.staleKeys_ = [];
 
     /**
      * @type {number}
